@@ -1,0 +1,18 @@
+{
+  "name": "sat-vocab",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/verify.js",
+    "export:html": "node scripts/export-html.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0"
+  }
+}
